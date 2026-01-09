@@ -3,7 +3,7 @@ const totalSlots = 20;
 const firstHourPrice = 5;
 const afterFirstHourPrice = 3;
 let parkingSlot = [] ;
-let parkedVehicles = JSON.parse(localStorage.getItem("parkedVehicles"));
+let parkedVehicles = JSON.parse(localStorage.getItem("parkedVehicles")) || [];
 
 const gridContainer = document.getElementById('parking-grid');
 const entryForm = document.getElementById('entry-form');
